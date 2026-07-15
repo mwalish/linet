@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Loving Memory | Linet Kamene Mwasaru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        warm: '#f8f5f0',
+                        soft: '#8b7d6b',
+                        deep: '#3a352f',
+                        gold: '#c19a6b'
+                    },
+                    fontFamily: {
+                        serif: ['Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .border-fade {
+                border-image: linear-gradient(to right, transparent, #c19a6b, transparent) 1;
+            }
+            .fade-in {
+                animation: fadeIn 1.5s ease-in forwards;
+                opacity: 0;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        }
+    </style>
+</head>
+<body class="bg-warm text-deep font-sans min-h-screen">
+    <!-- Hero Section -->
+    <header class="relative py-16 md:py-24 px-4 text-center fade-in">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block mb-6">
+                <i class="fa fa-heart text-gold text-3xl"></i>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-4 text-shadow">In Loving Memory of Linet Kamene Mwasaru</h1>
+            <p class="text-xl md:text-2xl text-soft italic mb-8">A True Hero, Gone But Never Forgotten</p>
+            <div class="w-32 h-1 mx-auto border-b-2 border-fade"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-12 px-4 fade-in" style="animation-delay: 0.3s">
+        <div class="max-w-3xl mx-auto text-center">
+            <div class="w-48 h-48 md:w-64 md:h-64 mx-auto rounded-full bg-white shadow-lg flex items-center justify-center mb-8 overflow-hidden border-4 border-gold/30">
+                <img src="lizx.jpeg" alt="Linet Kamene Mwasaru" class="w-full h-full object-cover" loading="lazy">
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">Beloved Linet</h2>
+            <p class="text-lg text-soft mb-6">
+                Your courage, kindness, and light touched every life you met. You stood tall for what is right, 
+                loved without condition, and left this world so much brighter than you found it.
+            </p>
+            <p class="text-lg text-soft italic">
+                "A hero is not just someone who conquers great battles, but someone who loves deeply, 
+                serves faithfully, and leaves a legacy of goodness that outlasts time."
+            </p>
+        </div>
+    </section>
+
+    <!-- Legacy Section -->
+    <section class="py-12 px-4 bg-white/50 fade-in" style="animation-delay: 0.6s">
+        <div class="max-w-5xl mx-auto">
+            <h3 class="text-2xl md:text-3xl font-serif font-bold text-center mb-10">The Beautiful Legacy She Leaves Behind</h3>
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-shield text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Gentle Courage</h4>
+                    <p class="text-soft">She faced every storm with quiet strength, never losing her soft heart or her hope for better days.</p>
+                </div>
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-heart text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Boundless Love</h4>
+                    <p class="text-soft">Her heart was big enough for everyone — family, friends, and even strangers felt seen and cherished by her.</p>
+                </div>
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-star text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Warm Light</h4>
+                    <p class="text-soft">Even in the darkest days, her smile and laughter brought comfort and hope to all who knew her.</p>
+                </div>
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-handshake-o text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Kindness Without End</h4>
+                    <p class="text-soft">She went out of her way to help others, never expecting anything in return — just happy to make someone smile.</p>
+                </div>
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-smile-o text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Joy That Lifted Others</h4>
+                    <p class="text-soft">Her laugh was contagious, her spirit bright, and she had a special gift for making people feel at home.</p>
+                </div>
+                <div class="p-6 bg-white rounded-lg shadow-sm">
+                    <i class="fa fa-book text-gold text-3xl mb-4"></i>
+                    <h4 class="font-semibold text-xl mb-2">Faithful & True</h4>
+                    <p class="text-soft">She stayed true to her values, loyal to those she loved, and walked with grace and faith every day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support & Donation Section -->
+    <section class="py-12 px-4 fade-in" style="animation-delay: 0.8s">
+        <div class="max-w-3xl mx-auto text-center bg-white/70 rounded-xl p-8 shadow-sm">
+            <i class="fa fa-hand-holding-heart text-gold text-3xl mb-4"></i>
+            <h3 class="text-2xl md:text-3xl font-serif font-bold mb-4">Stand With Her Family</h3>
+            <p class="text-lg text-soft mb-6">
+                As we honor Linet’s beautiful life, we also come together to support her beloved family during this difficult time. 
+                Any contribution, big or small, will help ease their burden and show them they are not alone.
+            </p>
+            <div class="bg-gold/10 rounded-lg p-6 inline-block">
+                <p class="text-sm text-soft mb-2">Send your support to:</p>
+                <p class="text-2xl font-bold text-deep font-serif">0742 553 170</p>
+                <p class="text-xs text-soft mt-2">M-Pesa / Mobile Money</p>
+            </div>
+            <p class="text-sm text-soft mt-6">
+                Thank you for your kindness, your prayers, and your love — just as Linet would have done for all of us.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tribute Section -->
+    <section class="py-12 px-4 fade-in" style="animation-delay: 1s">
+        <div class="max-w-3xl mx-auto text-center">
+            <h3 class="text-2xl md:text-3xl font-serif font-bold mb-6">We Will Miss You More Than Words Can Say</h3>
+            <p class="text-lg text-soft leading-relaxed mb-4">
+                Though your voice is silent and your steps are no longer here, your spirit walks beside us every single day. 
+                We will carry your memory in our hearts, honor your example, and live out the goodness you showed us.
+            </p>
+            <p class="text-lg text-soft italic leading-relaxed">
+                You were so loved, so special, and so deeply missed. Thank you for being our friend, our light, and our hero. 
+                Rest well, dear Linet — you have earned your perfect peace.
+            </p>
+            <div class="mt-10">
+                <i class="fa fa-cloud text-gold/50 text-4xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 text-center text-sm text-soft border-t border-gold/20">
+        <p>Created with love, in loving memory of Linet Kamene Mwasaru</p>
+        <p class="mt-2">🕊️ Forever in our hearts 🕊️</p>
+    </footer>
+</body>
+</html>
